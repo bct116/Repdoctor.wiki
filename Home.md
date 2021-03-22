@@ -1,0 +1,2 @@
+Welcome to the Repdoctor wiki!
+I would like promote preventive medicine by token based patient empowerment to change physician reputation.  I have many ideas and  examples but lack the  tech skills to  make the token. This will change  medicine from reactive to preventive. 
